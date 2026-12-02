@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated": "2026-11-24",
+  "generated": "2026-12-02",
   "playoff_week_start": 15,
   "tape": [
     {
@@ -101,20 +101,29 @@
       "top_pts": 176.6,
       "fine": 15,
       "low_week_no": 1
+    },
+    {
+      "week": 12,
+      "low": "josh_wildboy",
+      "low_pts": 108.84,
+      "top": "lem",
+      "top_pts": 176.9,
+      "fine": 25,
+      "low_week_no": 3
     }
   ],
   "ledger": {
     "josh_wildboy": {
-      "lows": 2,
-      "paid": 35,
+      "lows": 3,
+      "paid": 60,
       "tops": 1,
       "collected": 15
     },
     "lem": {
       "lows": 0,
       "paid": 0,
-      "tops": 2,
-      "collected": 30
+      "tops": 3,
+      "collected": 55
     },
     "trevor_bergerboy": {
       "lows": 3,
