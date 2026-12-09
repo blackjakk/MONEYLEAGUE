@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "fantasyfootballtiers.com (clustered expert consensus, half-PPR; QB list is 1QB-ordered)",
-  "fetched": "2026-12-02"
+  "fetched": "2026-12-09"
  },
  "tiers": {
   "QB": [
@@ -9,51 +9,51 @@
     "tier": 1,
     "players": [
      "Josh Allen",
-     "Joe Burrow",
-     "Trevor Lawrence",
-     "Caleb Williams"
+     "Brock Purdy",
+     "Jared Goff",
+     "Joe Burrow"
     ]
    },
    {
     "tier": 2,
     "players": [
-     "Jayden Daniels",
-     "Dak Prescott",
-     "Jared Goff",
-     "C.J. Stroud",
-     "Patrick Mahomes II",
      "Jordan Love",
-     "Brock Purdy"
+     "Patrick Mahomes II",
+     "C.J. Stroud",
+     "Caleb Williams",
+     "Cam Ward"
     ]
    },
    {
     "tier": 3,
     "players": [
      "Kirk Cousins",
+     "Bryce Young",
+     "Trevor Lawrence",
+     "Anthony Richardson Sr.",
      "Joe Milton III",
-     "Cam Ward",
-     "Sam Darnold",
-     "Matthew Stafford"
+     "Bo Nix"
     ]
    },
    {
     "tier": 4,
     "players": [
-     "Bo Nix",
-     "J.J. McCarthy",
-     "Tyler Shough",
-     "Michael Penix Jr.",
-     "Bryce Young",
-     "Mac Jones"
+     "Fernando Mendoza",
+     "Shedeur Sanders",
+     "Sam Darnold",
+     "Matthew Stafford",
+     "Baker Mayfield",
+     "Jayden Daniels",
+     "Justin Herbert"
     ]
    },
    {
     "tier": 5,
     "players": [
-     "Baker Mayfield",
-     "Shedeur Sanders",
-     "Justin Herbert",
-     "Tommy DeVito"
+     "Geno Smith",
+     "Jacoby Brissett",
+     "J.J. McCarthy",
+     "Spencer Rattler"
     ]
    }
   ],
@@ -62,75 +62,75 @@
     "tier": 1,
     "players": [
      "Jahmyr Gibbs",
-     "Bijan Robinson",
-     "Christian McCaffrey",
-     "Bucky Irving"
+     "Chuba Hubbard",
+     "Kenneth Walker III",
+     "James Cook III"
     ]
    },
    {
     "tier": 2,
     "players": [
-     "James Cook III",
-     "Kenneth Walker III",
-     "Chuba Hubbard",
-     "Jonah Coleman",
-     "Javonte Williams"
+     "Christian McCaffrey",
+     "Bucky Irving",
+     "Bijan Robinson",
+     "Jonathan Taylor"
     ]
    },
    {
     "tier": 3,
     "players": [
-     "Blake Corum",
-     "D'Andre Swift",
      "Tony Pollard",
-     "Rhamondre Stevenson",
-     "Josh Jacobs",
-     "Kyren Williams"
+     "Jonah Coleman",
+     "Ashton Jeanty",
+     "Blake Corum",
+     "Zach Charbonnet",
+     "D'Andre Swift"
     ]
    },
    {
     "tier": 4,
     "players": [
-     "Jacory Croskey-Merritt",
+     "Josh Jacobs",
      "Jaylen Warren",
-     "Zach Charbonnet",
-     "Chris Rodriguez Jr.",
-     "Cam Skattebo",
-     "Emmett Johnson"
+     "Omarion Hampton",
+     "Derrick Henry",
+     "Saquon Barkley",
+     "Rhamondre Stevenson"
     ]
    },
    {
     "tier": 5,
     "players": [
+     "Breece Hall",
      "Quinshon Judkins",
+     "Kyren Williams",
+     "Travis Etienne Jr.",
      "Aaron Jones Sr.",
-     "Ollie Gordon II",
-     "Omarion Hampton",
+     "Jacory Croskey-Merritt",
+     "Kyle Monangai",
      "Chase Brown",
-     "Kyle Monangai"
+     "Ollie Gordon II"
     ]
    },
    {
     "tier": 6,
     "players": [
-     "Travis Etienne Jr.",
-     "David Montgomery",
-     "Tyler Allgeier",
+     "RJ Harvey",
      "Jordan Mason",
-     "Jadarian Price"
+     "David Montgomery"
     ]
    },
    {
     "tier": 7,
     "players": [
+     "Emmett Johnson",
+     "Braelon Allen",
      "Samaje Perine",
-     "Saquon Barkley",
      "Woody Marks",
-     "Rico Dowdle",
-     "Kenny Gainwell",
-     "Dylan Sampson",
-     "Alvin Kamara",
-     "Austin Ekeler"
+     "Chris Rodriguez Jr.",
+     "Audric Estime",
+     "Justice Hill",
+     "Dylan Sampson"
     ]
    }
   ],
@@ -139,100 +139,100 @@
     "tier": 1,
     "players": [
      "Jaxon Smith-Njigba",
-     "Ja'Marr Chase",
      "Amon-Ra St. Brown",
-     "CeeDee Lamb"
+     "Ja'Marr Chase",
+     "Justin Jefferson",
+     "Christian Watson",
+     "DeVonta Smith",
+     "Matthew Golden"
     ]
    },
    {
     "tier": 2,
     "players": [
-     "DeVonta Smith",
-     "Justin Jefferson",
-     "Christian Watson",
-     "Chris Olave",
+     "Zay Flowers",
      "Drake London",
-     "Malik Nabers",
-     "Matthew Golden",
+     "Carnell Tate",
      "Nico Collins",
-     "George Pickens"
+     "Mike Evans",
+     "Chris Olave",
+     "Tetairoa McMillan",
+     "Jameson Williams",
+     "Rome Odunze"
     ]
    },
    {
     "tier": 3,
     "players": [
-     "Mike Evans",
-     "Carnell Tate",
-     "Jameson Williams",
-     "Luther Burden III",
+     "Malik Nabers",
+     "Ladd McConkey",
      "DJ Moore",
-     "Stefon Diggs",
-     "Tetairoa McMillan",
-     "Rome Odunze",
-     "KC Concepcion Jr."
+     "Luther Burden III",
+     "Garrett Wilson",
+     "KC Concepcion Jr.",
+     "Stefon Diggs"
     ]
    },
    {
     "tier": 4,
     "players": [
      "Jakobi Meyers",
-     "Rashee Rice",
-     "Ladd McConkey",
-     "Jordyn Tyson",
+     "Josh Downs",
      "Emeka Egbuka",
-     "DK Metcalf",
-     "Tee Higgins",
-     "Deebo Samuel Sr."
+     "Jalen Coker",
+     "Rashee Rice",
+     "Khalil Shakir"
     ]
    },
    {
     "tier": 5,
     "players": [
+     "Keenan Allen",
+     "DK Metcalf",
+     "Caleb Douglas",
+     "Pat Bryant",
      "Jaylen Waddle",
-     "Josh Cameron",
-     "Josh Downs",
-     "Khalil Shakir",
-     "Jalen Coker",
-     "Malachi Fields",
-     "Parker Washington"
+     "Denzel Boston"
     ]
    },
    {
     "tier": 6,
     "players": [
+     "Konata Mumpfield",
+     "Adonai Mitchell",
+     "Josh Cameron",
+     "Jordan Addison",
+     "Jordyn Tyson",
      "Makai Lemon",
+     "Elic Ayomanor",
+     "Devaughn Vele",
+     "Tre Tucker",
      "Tank Dell",
-     "Caleb Douglas",
-     "Keenan Allen"
+     "Malachi Fields"
     ]
    },
    {
     "tier": 7,
     "players": [
-     "Devaughn Vele",
-     "Konata Mumpfield",
-     "Treylon Burks",
-     "Ryan Flournoy",
-     "Chimere Dike",
-     "Germie Bernard",
-     "Mack Hollins",
-     "Pat Bryant",
+     "Tre' Harris",
      "Xavier Hutchinson",
+     "Treylon Burks",
+     "Marvin Harrison Jr.",
      "DeMario Douglas",
-     "Denzel Boston"
+     "Mack Hollins",
+     "Omar Cooper Jr.",
+     "Romeo Doubs"
     ]
    },
    {
     "tier": 8,
     "players": [
-     "Tre' Harris",
-     "Elic Ayomanor",
-     "Brian Thomas Jr.",
      "Cooper Kupp",
-     "Ted Hurst III",
-     "Roman Wilson",
+     "Germie Bernard",
      "Courtland Sutton",
-     "Marvin Harrison Jr."
+     "Ted Hurst III",
+     "Darius Cooper",
+     "Jerry Jeudy"
     ]
    }
   ],
@@ -240,51 +240,51 @@
    {
     "tier": 1,
     "players": [
-     "Trey McBride",
+     "Brock Bowers",
      "George Kittle",
      "Isaiah Likely",
      "Harold Fannin Jr.",
-     "Travis Kelce",
-     "T.J. Hockenson",
      "Sam LaPorta"
     ]
    },
    {
     "tier": 2,
     "players": [
-     "Tucker Kraft",
-     "Dalton Kincaid",
-     "Kyle Pitts Sr.",
-     "Chig Okonkwo",
-     "Mike Gesicki"
+     "Travis Kelce",
+     "T.J. Hockenson",
+     "Tyler Warren",
+     "Dalton Kincaid"
     ]
    },
    {
     "tier": 3,
     "players": [
+     "Tucker Kraft",
      "Hunter Henry",
-     "Colby Parkinson",
-     "Pat Freiermuth",
-     "AJ Barner",
-     "Dallas Goedert"
+     "Kyle Pitts Sr.",
+     "Chig Okonkwo",
+     "Dalton Schultz"
     ]
    },
    {
     "tier": 4,
     "players": [
+     "Pat Freiermuth",
+     "Mike Gesicki",
      "Darren Waller",
-     "Dalton Schultz",
-     "Greg Dulcich",
-     "Gunnar Helm",
-     "Sam Roush",
-     "Tyler Higbee"
+     "AJ Barner",
+     "Mark Andrews",
+     "Tyler Higbee",
+     "Brenton Strange"
     ]
    },
    {
     "tier": 5,
     "players": [
-     "Eli Raridon",
-     "Darnell Washington"
+     "Michael Mayer",
+     "Sam Roush",
+     "Greg Dulcich",
+     "Colby Parkinson"
     ]
    }
   ]
