@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated": "2026-12-09",
+  "generated": "2026-12-16",
   "playoff_week_start": 15,
   "tape": [
     {
@@ -119,6 +119,15 @@
       "top_pts": 154.14,
       "fine": 15,
       "low_week_no": 1
+    },
+    {
+      "week": 14,
+      "low": "trevor_bergerboy",
+      "low_pts": 88.88,
+      "top": "donnie",
+      "top_pts": 174.62,
+      "fine": 30,
+      "low_week_no": 4
     }
   ],
   "ledger": {
@@ -135,8 +144,8 @@
       "collected": 55
     },
     "trevor_bergerboy": {
-      "lows": 3,
-      "paid": 60,
+      "lows": 4,
+      "paid": 90,
       "tops": 0,
       "collected": 0
     },
@@ -161,8 +170,8 @@
     "donnie": {
       "lows": 1,
       "paid": 15,
-      "tops": 3,
-      "collected": 60
+      "tops": 4,
+      "collected": 90
     },
     "brower_barry": {
       "lows": 1,

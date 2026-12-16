@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-09",
+    "generated": "2026-12-16",
     "seasons_used": [
       2023,
       2024
@@ -426,11 +426,11 @@
           "keeper_cost": "R13"
         },
         {
-          "name": "Jalen McMillan",
-          "pos": "WR",
+          "name": "Jonathon Brooks",
+          "pos": "RB",
           "stash": 0.4,
-          "survival": 0.7,
-          "adp": 192.0,
+          "survival": 1.0,
+          "adp": 194.1,
           "keeper_cost": "R13"
         }
       ]
@@ -440,14 +440,6 @@
       "overall": 187,
       "option_value": 6.1,
       "candidates": [
-        {
-          "name": "Jonathon Brooks",
-          "pos": "RB",
-          "stash": 0.4,
-          "survival": 1.0,
-          "adp": 194.1,
-          "keeper_cost": "R14"
-        },
         {
           "name": "Troy Franklin",
           "pos": "WR",
@@ -463,6 +455,14 @@
           "survival": 0.9,
           "adp": 196.1,
           "keeper_cost": "R14"
+        },
+        {
+          "name": "Chimere Dike",
+          "pos": "WR",
+          "stash": 0.4,
+          "survival": 1.0,
+          "adp": 199.0,
+          "keeper_cost": "R14"
         }
       ]
     },
@@ -471,14 +471,6 @@
       "overall": 198,
       "option_value": 13.3,
       "candidates": [
-        {
-          "name": "Chimere Dike",
-          "pos": "WR",
-          "stash": 0.4,
-          "survival": 1.0,
-          "adp": 199.0,
-          "keeper_cost": "R15"
-        },
         {
           "name": "Tre' Harris",
           "pos": "WR",
@@ -493,6 +485,14 @@
           "stash": 0.4,
           "survival": 1.0,
           "adp": 206.7,
+          "keeper_cost": "R15"
+        },
+        {
+          "name": "Ja'Kobi Lane",
+          "pos": "WR",
+          "stash": 0.4,
+          "survival": 1.0,
+          "adp": 207.3,
           "keeper_cost": "R15"
         }
       ]
