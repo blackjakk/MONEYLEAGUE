@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated": "2026-12-16",
+  "generated": "2026-12-22",
   "weeks_played": [
     1,
     2,
@@ -15,104 +15,105 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
   "standings": [
     {
       "rid": 9,
       "mid": "brian_bigguap",
-      "cum_pf": 1985.6599999999999,
-      "cum_opt": 2075.76,
-      "wins": 8,
+      "cum_pf": 2132.18,
+      "cum_opt": 2224.98,
+      "wins": 9,
       "losses": 6
     },
     {
       "rid": 11,
       "mid": "trevor_bergerboy",
-      "cum_pf": 1469.3400000000001,
-      "cum_opt": 1696.9199999999998,
+      "cum_pf": 1582.7800000000002,
+      "cum_opt": 1848.6599999999999,
       "wins": 6,
-      "losses": 8
+      "losses": 9
     },
     {
       "rid": 5,
       "mid": "kyle_figgy",
-      "cum_pf": 1940.7800000000002,
-      "cum_opt": 2113.1,
-      "wins": 9,
+      "cum_pf": 2111.1000000000004,
+      "cum_opt": 2289.52,
+      "wins": 10,
       "losses": 5
     },
     {
       "rid": 6,
       "mid": "lem",
-      "cum_pf": 2059.1400000000003,
-      "cum_opt": 2196.38,
+      "cum_pf": 2234.86,
+      "cum_opt": 2382.6,
       "wins": 9,
       "losses": 5
     },
     {
       "rid": 8,
       "mid": "brower_barry",
-      "cum_pf": 1867.6,
-      "cum_opt": 2086.48,
+      "cum_pf": 1990.1599999999999,
+      "cum_opt": 2212.34,
       "wins": 8,
-      "losses": 6
+      "losses": 7
     },
     {
       "rid": 3,
       "mid": "ankur_patel",
-      "cum_pf": 1637.7,
-      "cum_opt": 1817.22,
+      "cum_pf": 1713.94,
+      "cum_opt": 1929.26,
       "wins": 7,
       "losses": 7
     },
     {
       "rid": 4,
       "mid": "troy_mullings",
-      "cum_pf": 1703.7799999999995,
-      "cum_opt": 1903.5799999999997,
-      "wins": 4,
+      "cum_pf": 1848.5799999999995,
+      "cum_opt": 2051.08,
+      "wins": 5,
       "losses": 10
     },
     {
       "rid": 7,
       "mid": "eric_m",
-      "cum_pf": 1606.08,
-      "cum_opt": 1827.1599999999999,
-      "wins": 4,
+      "cum_pf": 1755.3999999999999,
+      "cum_opt": 1989.3,
+      "wins": 5,
       "losses": 10
     },
     {
       "rid": 1,
       "mid": "tim_breswick",
-      "cum_pf": 1685.84,
-      "cum_opt": 1812.82,
+      "cum_pf": 1782.28,
+      "cum_opt": 1934.1599999999999,
       "wins": 4,
-      "losses": 10
+      "losses": 11
     },
     {
       "rid": 10,
       "mid": "josh_wildboy",
-      "cum_pf": 1736.26,
-      "cum_opt": 1975.68,
+      "cum_pf": 1851.86,
+      "cum_opt": 2100.1800000000003,
       "wins": 6,
       "losses": 8
     },
     {
       "rid": 2,
       "mid": "donnie",
-      "cum_pf": 1992.2000000000003,
-      "cum_opt": 2173.94,
+      "cum_pf": 2119.86,
+      "cum_opt": 2339.1,
       "wins": 10,
       "losses": 4
     },
     {
       "rid": 12,
       "mid": "coop",
-      "cum_pf": 1917.9799999999998,
-      "cum_opt": 2093.28,
+      "cum_pf": 2052.14,
+      "cum_opt": 2261.96,
       "wins": 9,
-      "losses": 5
+      "losses": 6
     }
   ],
   "history": [
@@ -1627,6 +1628,114 @@
       "optimal": 152.8,
       "leak": 18.2,
       "above_median": false
+    },
+    {
+      "week": 15,
+      "roster_id": 1,
+      "manager": "tim_breswick",
+      "actual": 96.44,
+      "optimal": 121.34,
+      "leak": 24.9,
+      "above_median": false
+    },
+    {
+      "week": 15,
+      "roster_id": 2,
+      "manager": "donnie",
+      "actual": 127.66,
+      "optimal": 165.16,
+      "leak": 37.5,
+      "above_median": false
+    },
+    {
+      "week": 15,
+      "roster_id": 3,
+      "manager": "ankur_patel",
+      "actual": 76.24,
+      "optimal": 112.04,
+      "leak": 35.8,
+      "above_median": false
+    },
+    {
+      "week": 15,
+      "roster_id": 4,
+      "manager": "troy_mullings",
+      "actual": 144.8,
+      "optimal": 147.5,
+      "leak": 2.7,
+      "above_median": true
+    },
+    {
+      "week": 15,
+      "roster_id": 5,
+      "manager": "kyle_figgy",
+      "actual": 170.32,
+      "optimal": 176.42,
+      "leak": 6.1,
+      "above_median": true
+    },
+    {
+      "week": 15,
+      "roster_id": 6,
+      "manager": "lem",
+      "actual": 175.72,
+      "optimal": 186.22,
+      "leak": 10.5,
+      "above_median": true
+    },
+    {
+      "week": 15,
+      "roster_id": 7,
+      "manager": "eric_m",
+      "actual": 149.32,
+      "optimal": 162.14,
+      "leak": 12.82,
+      "above_median": true
+    },
+    {
+      "week": 15,
+      "roster_id": 8,
+      "manager": "brower_barry",
+      "actual": 122.56,
+      "optimal": 125.86,
+      "leak": 3.3,
+      "above_median": false
+    },
+    {
+      "week": 15,
+      "roster_id": 9,
+      "manager": "brian_bigguap",
+      "actual": 146.52,
+      "optimal": 149.22,
+      "leak": 2.7,
+      "above_median": true
+    },
+    {
+      "week": 15,
+      "roster_id": 10,
+      "manager": "josh_wildboy",
+      "actual": 115.6,
+      "optimal": 124.5,
+      "leak": 8.9,
+      "above_median": false
+    },
+    {
+      "week": 15,
+      "roster_id": 11,
+      "manager": "trevor_bergerboy",
+      "actual": 113.44,
+      "optimal": 151.74,
+      "leak": 38.3,
+      "above_median": false
+    },
+    {
+      "week": 15,
+      "roster_id": 12,
+      "manager": "coop",
+      "actual": 134.16,
+      "optimal": 168.68,
+      "leak": 34.52,
+      "above_median": true
     }
   ]
 }

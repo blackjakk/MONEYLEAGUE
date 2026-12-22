@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-16",
+    "generated": "2026-12-22",
     "seasons_used": [
       2023,
       2024
@@ -457,11 +457,11 @@
           "keeper_cost": "R14"
         },
         {
-          "name": "Chimere Dike",
+          "name": "Tre' Harris",
           "pos": "WR",
           "stash": 0.4,
-          "survival": 1.0,
-          "adp": 199.0,
+          "survival": 0.8,
+          "adp": 204.8,
           "keeper_cost": "R14"
         }
       ]
@@ -471,14 +471,6 @@
       "overall": 198,
       "option_value": 13.3,
       "candidates": [
-        {
-          "name": "Tre' Harris",
-          "pos": "WR",
-          "stash": 0.4,
-          "survival": 0.8,
-          "adp": 204.8,
-          "keeper_cost": "R15"
-        },
         {
           "name": "Kaytron Allen",
           "pos": "RB",
@@ -493,6 +485,14 @@
           "stash": 0.4,
           "survival": 1.0,
           "adp": 207.3,
+          "keeper_cost": "R15"
+        },
+        {
+          "name": "Isaac TeSlaa",
+          "pos": "WR",
+          "stash": 0.4,
+          "survival": 0.9,
+          "adp": 209.0,
           "keeper_cost": "R15"
         }
       ]

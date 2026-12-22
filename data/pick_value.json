@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:39:43+00:00",
+  "generated_at": "2026-12-22T19:58:39+00:00",
   "seasons_covered": [
     2023,
     2024,
@@ -23,123 +23,123 @@
   },
   "by_round": {
     "1": {
-      "mean_vbd": 139.0,
-      "median_vbd": 143.2,
-      "mean_points": 226.6,
+      "mean_vbd": 142.8,
+      "median_vbd": 143.7,
+      "mean_points": 232.6,
       "n_samples": 48
     },
     "2": {
-      "mean_vbd": 99.9,
-      "median_vbd": 95.2,
-      "mean_points": 192.2,
+      "mean_vbd": 101.7,
+      "median_vbd": 102.0,
+      "mean_points": 196.2,
       "n_samples": 47
     },
     "3": {
-      "mean_vbd": 72.8,
-      "median_vbd": 66.5,
-      "mean_points": 154.8,
+      "mean_vbd": 76.4,
+      "median_vbd": 71.5,
+      "mean_points": 160.7,
       "n_samples": 48
     },
     "4": {
-      "mean_vbd": 87.6,
-      "median_vbd": 83.8,
-      "mean_points": 166.6,
+      "mean_vbd": 90.1,
+      "median_vbd": 85.5,
+      "mean_points": 171.3,
       "n_samples": 45
     },
     "5": {
-      "mean_vbd": 66.1,
+      "mean_vbd": 67.2,
       "median_vbd": 57.5,
-      "mean_points": 145.4,
+      "mean_points": 148.1,
       "n_samples": 41
     },
     "6": {
-      "mean_vbd": 47.7,
+      "mean_vbd": 48.0,
       "median_vbd": 45.6,
-      "mean_points": 124.0,
+      "mean_points": 125.9,
       "n_samples": 43
     },
     "7": {
-      "mean_vbd": 54.9,
+      "mean_vbd": 56.4,
       "median_vbd": 52.5,
-      "mean_points": 133.7,
+      "mean_points": 136.8,
       "n_samples": 41
     },
     "8": {
-      "mean_vbd": 56.5,
+      "mean_vbd": 58.8,
       "median_vbd": 44.6,
-      "mean_points": 134.5,
+      "mean_points": 138.8,
       "n_samples": 41
     },
     "9": {
-      "mean_vbd": 19.2,
-      "median_vbd": 3.6,
-      "mean_points": 104.4,
+      "mean_vbd": 21.5,
+      "median_vbd": 1.6,
+      "mean_points": 108.4,
       "n_samples": 43
     },
     "10": {
-      "mean_vbd": 26.8,
-      "median_vbd": 20.6,
-      "mean_points": 104.0,
+      "mean_vbd": 26.3,
+      "median_vbd": 22.3,
+      "mean_points": 105.7,
       "n_samples": 40
     },
     "11": {
-      "mean_vbd": 10.8,
+      "mean_vbd": 10.3,
       "median_vbd": 0.0,
-      "mean_points": 89.6,
+      "mean_points": 90.4,
       "n_samples": 39
     },
     "12": {
-      "mean_vbd": 12.3,
+      "mean_vbd": 11.4,
       "median_vbd": 0.0,
-      "mean_points": 83.5,
+      "mean_points": 84.7,
       "n_samples": 43
     },
     "13": {
-      "mean_vbd": -7.0,
-      "median_vbd": -24.5,
-      "mean_points": 67.1,
+      "mean_vbd": -8.6,
+      "median_vbd": -24.8,
+      "mean_points": 68.4,
       "n_samples": 38
     },
     "14": {
-      "mean_vbd": 6.3,
+      "mean_vbd": 5.4,
       "median_vbd": -7.7,
-      "mean_points": 74.2,
+      "mean_points": 76.3,
       "n_samples": 40
     },
     "15": {
-      "mean_vbd": 29.1,
-      "median_vbd": 44.0,
-      "mean_points": 94.8,
+      "mean_vbd": 27.8,
+      "median_vbd": 37.7,
+      "mean_points": 95.8,
       "n_samples": 34
     },
     "16": {
-      "mean_vbd": 9.5,
+      "mean_vbd": 9.1,
       "median_vbd": 0.0,
-      "mean_points": 61.2,
+      "mean_points": 63.2,
       "n_samples": 48
     },
     "17": {
-      "mean_vbd": 19.0,
+      "mean_vbd": 18.9,
       "median_vbd": 18.2,
-      "mean_points": 68.3,
+      "mean_points": 70.4,
       "n_samples": 48
     }
   },
   "by_round_position": {
     "1": {
       "QB": {
-        "mean_vbd": 145.2,
-        "mean_points": 254.4,
+        "mean_vbd": 148.0,
+        "mean_points": 260.0,
         "n_samples": 14
       },
       "RB": {
-        "mean_vbd": 153.8,
-        "mean_points": 239.7,
+        "mean_vbd": 160.2,
+        "mean_points": 247.9,
         "n_samples": 16
       },
       "WR": {
-        "mean_vbd": 121.3,
-        "mean_points": 192.4,
+        "mean_vbd": 123.5,
+        "mean_points": 196.7,
         "n_samples": 17
       },
       "TE": {
@@ -150,135 +150,135 @@
     },
     "2": {
       "QB": {
-        "mean_vbd": 96.0,
-        "mean_points": 213.1,
+        "mean_vbd": 100.7,
+        "mean_points": 221.9,
         "n_samples": 13
       },
       "RB": {
-        "mean_vbd": 107.0,
-        "mean_points": 196.9,
+        "mean_vbd": 109.0,
+        "mean_points": 200.3,
         "n_samples": 20
       },
       "WR": {
-        "mean_vbd": 91.2,
+        "mean_vbd": 89.6,
         "mean_points": 161.5,
         "n_samples": 14
       }
     },
     "3": {
       "QB": {
-        "mean_vbd": 111.0,
-        "mean_points": 229.5,
+        "mean_vbd": 112.8,
+        "mean_points": 235.8,
         "n_samples": 10
       },
       "RB": {
-        "mean_vbd": 66.2,
-        "mean_points": 163.6,
+        "mean_vbd": 68.7,
+        "mean_points": 166.8,
         "n_samples": 16
       },
       "WR": {
-        "mean_vbd": 61.9,
-        "mean_points": 124.8,
+        "mean_vbd": 67.0,
+        "mean_points": 132.4,
         "n_samples": 19
       },
       "TE": {
-        "mean_vbd": 71.4,
-        "mean_points": 105.8,
+        "mean_vbd": 76.3,
+        "mean_points": 110.6,
         "n_samples": 3
       }
     },
     "4": {
       "QB": {
-        "mean_vbd": 160.1,
-        "mean_points": 263.6,
+        "mean_vbd": 165.8,
+        "mean_points": 273.6,
         "n_samples": 9
       },
       "RB": {
-        "mean_vbd": 63.9,
-        "mean_points": 150.5,
+        "mean_vbd": 67.1,
+        "mean_points": 155.4,
         "n_samples": 10
       },
       "WR": {
-        "mean_vbd": 73.4,
-        "mean_points": 144.4,
+        "mean_vbd": 73.5,
+        "mean_points": 146.3,
         "n_samples": 22
       },
       "TE": {
-        "mean_vbd": 52.8,
-        "mean_points": 93.8,
+        "mean_vbd": 59.4,
+        "mean_points": 100.3,
         "n_samples": 4
       }
     },
     "5": {
       "QB": {
-        "mean_vbd": 85.1,
+        "mean_vbd": 83.2,
         "mean_points": 194.4,
         "n_samples": 7
       },
       "RB": {
-        "mean_vbd": 44.6,
-        "mean_points": 131.8,
+        "mean_vbd": 43.5,
+        "mean_points": 132.4,
         "n_samples": 11
       },
       "WR": {
-        "mean_vbd": 59.5,
-        "mean_points": 133.9,
+        "mean_vbd": 62.6,
+        "mean_points": 138.7,
         "n_samples": 17
       },
       "TE": {
-        "mean_vbd": 107.4,
-        "mean_points": 143.9,
+        "mean_vbd": 111.4,
+        "mean_points": 147.8,
         "n_samples": 6
       }
     },
     "6": {
       "QB": {
-        "mean_vbd": 114.2,
-        "mean_points": 227.6,
+        "mean_vbd": 113.5,
+        "mean_points": 229.3,
         "n_samples": 5
       },
       "RB": {
-        "mean_vbd": -21.8,
-        "mean_points": 80.1,
+        "mean_vbd": -21.0,
+        "mean_points": 81.5,
         "n_samples": 13
       },
       "WR": {
-        "mean_vbd": 44.4,
-        "mean_points": 116.0,
+        "mean_vbd": 44.7,
+        "mean_points": 118.8,
         "n_samples": 18
       },
       "TE": {
-        "mean_vbd": 97.2,
-        "mean_points": 122.1,
+        "mean_vbd": 97.5,
+        "mean_points": 122.4,
         "n_samples": 7
       }
     },
     "7": {
       "QB": {
-        "mean_vbd": 76.0,
-        "mean_points": 196.5,
+        "mean_vbd": 78.8,
+        "mean_points": 202.1,
         "n_samples": 5
       },
       "RB": {
-        "mean_vbd": 55.6,
-        "mean_points": 140.4,
+        "mean_vbd": 61.1,
+        "mean_points": 147.8,
         "n_samples": 12
       },
       "WR": {
-        "mean_vbd": 40.1,
+        "mean_vbd": 38.6,
         "mean_points": 115.5,
         "n_samples": 21
       },
       "TE": {
-        "mean_vbd": 100.0,
-        "mean_points": 120.2,
+        "mean_vbd": 101.3,
+        "mean_points": 121.6,
         "n_samples": 3
       }
     },
     "8": {
       "QB": {
-        "mean_vbd": 104.5,
-        "mean_points": 211.1,
+        "mean_vbd": 108.6,
+        "mean_points": 221.0,
         "n_samples": 9
       },
       "RB": {
@@ -287,35 +287,35 @@
         "n_samples": 10
       },
       "WR": {
-        "mean_vbd": 18.3,
-        "mean_points": 89.3,
+        "mean_vbd": 20.5,
+        "mean_points": 93.6,
         "n_samples": 14
       },
       "TE": {
-        "mean_vbd": 86.1,
-        "mean_points": 117.8,
+        "mean_vbd": 88.2,
+        "mean_points": 119.9,
         "n_samples": 7
       },
       "K": {
-        "mean_vbd": 120.1,
-        "mean_points": 124.1,
+        "mean_vbd": 125.9,
+        "mean_points": 129.9,
         "n_samples": 1
       }
     },
     "9": {
       "QB": {
-        "mean_vbd": 57.3,
-        "mean_points": 180.9,
+        "mean_vbd": 65.5,
+        "mean_points": 192.3,
         "n_samples": 9
       },
       "RB": {
-        "mean_vbd": -5.4,
-        "mean_points": 86.9,
+        "mean_vbd": -2.6,
+        "mean_points": 90.9,
         "n_samples": 15
       },
       "WR": {
-        "mean_vbd": 14.5,
-        "mean_points": 83.5,
+        "mean_vbd": 13.2,
+        "mean_points": 84.2,
         "n_samples": 15
       },
       "TE": {
@@ -331,13 +331,13 @@
         "n_samples": 6
       },
       "RB": {
-        "mean_vbd": -13.5,
-        "mean_points": 75.4,
+        "mean_vbd": -13.3,
+        "mean_points": 77.1,
         "n_samples": 16
       },
       "WR": {
-        "mean_vbd": 25.0,
-        "mean_points": 89.4,
+        "mean_vbd": 25.3,
+        "mean_points": 92.5,
         "n_samples": 13
       },
       "TE": {
@@ -346,7 +346,7 @@
         "n_samples": 3
       },
       "DEF": {
-        "mean_vbd": 60.4,
+        "mean_vbd": 46.8,
         "mean_points": 83.6,
         "n_samples": 2
       }
@@ -358,18 +358,18 @@
         "n_samples": 6
       },
       "RB": {
-        "mean_vbd": 2.4,
-        "mean_points": 89.0,
+        "mean_vbd": 3.0,
+        "mean_points": 91.3,
         "n_samples": 10
       },
       "WR": {
-        "mean_vbd": -8.7,
+        "mean_vbd": -10.5,
         "mean_points": 69.8,
         "n_samples": 18
       },
       "TE": {
-        "mean_vbd": 48.8,
-        "mean_points": 77.0,
+        "mean_vbd": 49.9,
+        "mean_points": 78.1,
         "n_samples": 4
       },
       "DEF": {
@@ -380,18 +380,18 @@
     },
     "12": {
       "QB": {
-        "mean_vbd": 55.6,
-        "mean_points": 172.4,
+        "mean_vbd": 54.7,
+        "mean_points": 176.3,
         "n_samples": 6
       },
       "RB": {
-        "mean_vbd": -3.4,
-        "mean_points": 86.0,
+        "mean_vbd": -3.7,
+        "mean_points": 87.2,
         "n_samples": 12
       },
       "WR": {
-        "mean_vbd": -5.9,
-        "mean_points": 59.4,
+        "mean_vbd": -7.8,
+        "mean_points": 60.4,
         "n_samples": 15
       },
       "TE": {
@@ -412,18 +412,18 @@
     },
     "13": {
       "QB": {
-        "mean_vbd": -3.0,
+        "mean_vbd": -8.1,
         "mean_points": 96.4,
         "n_samples": 4
       },
       "RB": {
-        "mean_vbd": -39.4,
-        "mean_points": 47.6,
+        "mean_vbd": -39.0,
+        "mean_points": 49.6,
         "n_samples": 13
       },
       "WR": {
-        "mean_vbd": -12.9,
-        "mean_points": 68.7,
+        "mean_vbd": -14.7,
+        "mean_points": 69.7,
         "n_samples": 13
       },
       "TE": {
@@ -437,8 +437,8 @@
         "n_samples": 3
       },
       "DEF": {
-        "mean_vbd": 47.0,
-        "mean_points": 78.0,
+        "mean_vbd": 42.2,
+        "mean_points": 80.0,
         "n_samples": 4
       }
     },
@@ -449,13 +449,13 @@
         "n_samples": 5
       },
       "RB": {
-        "mean_vbd": -40.2,
-        "mean_points": 54.2,
+        "mean_vbd": -38.1,
+        "mean_points": 57.5,
         "n_samples": 18
       },
       "WR": {
-        "mean_vbd": 7.9,
-        "mean_points": 67.8,
+        "mean_vbd": 6.1,
+        "mean_points": 68.8,
         "n_samples": 6
       },
       "TE": {
@@ -469,8 +469,8 @@
         "n_samples": 3
       },
       "DEF": {
-        "mean_vbd": 66.3,
-        "mean_points": 88.6,
+        "mean_vbd": 58.9,
+        "mean_points": 91.9,
         "n_samples": 6
       }
     },
@@ -481,13 +481,13 @@
         "n_samples": 5
       },
       "RB": {
-        "mean_vbd": 9.0,
+        "mean_vbd": 8.1,
         "mean_points": 104.8,
         "n_samples": 7
       },
       "WR": {
-        "mean_vbd": 0.2,
-        "mean_points": 77.2,
+        "mean_vbd": 1.0,
+        "mean_points": 79.3,
         "n_samples": 7
       },
       "TE": {
@@ -501,8 +501,8 @@
         "n_samples": 5
       },
       "DEF": {
-        "mean_vbd": 54.0,
-        "mean_points": 78.8,
+        "mean_vbd": 46.6,
+        "mean_points": 81.8,
         "n_samples": 5
       }
     },
@@ -513,13 +513,13 @@
         "n_samples": 4
       },
       "RB": {
-        "mean_vbd": -50.3,
+        "mean_vbd": -51.6,
         "mean_points": 41.0,
         "n_samples": 9
       },
       "WR": {
-        "mean_vbd": -19.8,
-        "mean_points": 54.4,
+        "mean_vbd": -20.5,
+        "mean_points": 55.7,
         "n_samples": 11
       },
       "TE": {
@@ -528,13 +528,13 @@
         "n_samples": 2
       },
       "K": {
-        "mean_vbd": 69.6,
-        "mean_points": 79.3,
+        "mean_vbd": 72.9,
+        "mean_points": 82.6,
         "n_samples": 13
       },
       "DEF": {
-        "mean_vbd": 48.4,
-        "mean_points": 75.0,
+        "mean_vbd": 43.5,
+        "mean_points": 78.7,
         "n_samples": 9
       }
     },
@@ -545,13 +545,13 @@
         "n_samples": 1
       },
       "RB": {
-        "mean_vbd": -22.1,
+        "mean_vbd": -22.8,
         "mean_points": 76.1,
         "n_samples": 9
       },
       "WR": {
-        "mean_vbd": -22.6,
-        "mean_points": 52.6,
+        "mean_vbd": -21.3,
+        "mean_points": 55.2,
         "n_samples": 15
       },
       "TE": {
@@ -560,13 +560,13 @@
         "n_samples": 4
       },
       "K": {
-        "mean_vbd": 48.6,
-        "mean_points": 59.4,
+        "mean_vbd": 50.4,
+        "mean_points": 61.2,
         "n_samples": 10
       },
       "DEF": {
-        "mean_vbd": 75.1,
-        "mean_points": 101.8,
+        "mean_vbd": 71.2,
+        "mean_points": 106.4,
         "n_samples": 9
       }
     }
